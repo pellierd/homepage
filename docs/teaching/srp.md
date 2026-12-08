@@ -39,7 +39,7 @@ La première période du projet est consacrée à l'élaboration des documents p
 - **Sujet n°2** : [Application web dédiée aux étudiants recherchant un logement](srp/Sujet_2_2026.pdf)
     - M1: Paul Cogitore et Evan Moras ([GIT](https://github.com/Paulux-P/ProjetTER))
 - **Sujet n°3** : [Refonte du site μGlyph](srp/Sujet_3_2026.pdf)
-    - M1: Jarod Tivollier, Lili Goy ([GIT](https://gricad-gitlab.univ-grenoble-alpes.fr/chaffana/microglyph-website])
+    - M1: Jarod Tivollier, Lili Goy ([GIT](https://gricad-gitlab.univ-grenoble-alpes.fr/chaffana/microglyph-website))
 - **Sujet n°4** : [Éditeur web de graphes UNL](srp/Sujet_4_2026.pdf)
     - M1: Yanis Harkati and Katlyn Serre
 - **Sujet n°5** : [U-QUAIL — plateforme d'évaluation par des experts des réponses produites par des IA sur graphes de connaissances biomédicales](srp/Sujet_5_2026.pdf)
