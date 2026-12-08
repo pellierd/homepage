@@ -56,6 +56,10 @@ La première période du projet est consacrée à l'élaboration des documents p
     - M1: Valentin MASSARD et Romain REYMOND
 - **Sujet n°12** : [Évaluation de la performance d’un regard robotique
 dans une tâche d’interaction humain-cobot](srp/Sujet_12_2026.pdf)
+- **Sujet n°13** : Extension d'un analyseur syntaxique neuronal : développement et intégration d'un module d'analyse en dépendances
+    - M2: Aylin Guventurk, Louane Mainguet
+- **Sujet n°14**: Benchmark d'approches de transcription automatique et évaluation d'approches de post-correction (Projet Music Graph RAG)
+    - M2: Milhane Rabehi
 
 
 
