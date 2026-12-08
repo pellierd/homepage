@@ -37,16 +37,16 @@ La première période du projet est consacrée à l'élaboration des documents p
 
 - **Sujet n°1** : [SEED : l’IAG au service de l’informatique décisionnelle](srp/Sujet_1_2026.pdf) [Plus disponible]
 - **Sujet n°2** : [Application web dédiée aux étudiants recherchant un logement](srp/Sujet_2_2026.pdf)
-  - M1: Paul Cogitore et Evan Moras
+  - M1: Paul Cogitore et Evan Moras ([GIT](https://github.com/Paulux-P/ProjetTER))
 - **Sujet n°3** : [Refonte du site μGlyph](srp/Sujet_3_2026.pdf)
-  - M1: Jarod Tivollier, Lili Goy [(Git)](https://gricad-gitlab.univ-grenoble-alpes.fr/chaffana/microglyph-website)
+  - M1: Jarod Tivollier, Lili Goy ([Git](https://gricad-gitlab.univ-grenoble-alpes.fr/chaffana/microglyph-website])
 - **Sujet n°4** : [Éditeur web de graphes UNL](srp/Sujet_4_2026.pdf)
   - M1: Yanis Harkati and Katlyn Serre
 - **Sujet n°5** : [U-QUAIL — plateforme d'évaluation par des experts des réponses produites par des IA sur graphes de connaissances biomédicales](srp/Sujet_5_2026.pdf)
   - M1: Ange Kevine NIMBONA, Khadim KANE, Cedrix KENGNI
 - **Sujet n°6** : [Réalisation d'une interface de commande du synthétiseur audio modulaire RUMS](srp/Sujet_6_2026.pdf)
 - **Sujet n°7** : [Amélioration et test d’une application pour l’apprentissage de stratégies de mémorisation chez l’enfant](srp/Sujet_7_2026.pdf)
-  - ​M1: Timothé Jacob, Axel Tierrie : [Git|https://github.com/tiimjcb/groupement-categoriel]
+  - ​M1: Timothé Jacob, Axel Tierrie : ([GIT](https://github.com/tiimjcb/groupement-categoriel))
   - M2: Alex MARCHETTO, Alexis REBELO, Brice MC CARTHY
 - **Sujet n°8** : [Benchmark d’approches de transcription automatique de conférences relatives au domaine musical](srp/Sujet_8_2026.pdf)
 - **Sujet n°9** : [Classification automatique de commentaires métacognitifs des élèves : comparaison de modèles de langage gratuits et payants](srp/Sujet_9_2026.pdf)
