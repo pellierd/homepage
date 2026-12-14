@@ -69,7 +69,7 @@ La librairie utilisée est [leJos](https://lejos.sourceforge.io/). Pour l'instal
   | Groupe | Étudiants | GitHub |
   |--------|-----------|--------|
   | n°1 | Ahmed Aniati, Argoud Romain, Ben Allal Seghir Tanis, Niamouke Ekoumi | [GitHub](https://github.com/romain207/Marvin-Project.git) |
-  | n°2 | Matheo Biarra, Navarro Killian, Bercier Ethan, Oublié Nathan | [GitHub](https://github.com/users/kiks158/projects/1/views/1) |
+  | n°2 | Matheo Biarra, Navarro Killian, Bercier Ethan, Oublié Nathan | [GitHub](https://github.com/matheodiarra-ath/EV3-robot-L3-miashs/) |
   | n°3 | Medi Saou, Ruben Weymeersch, Candice Mathon, Hadjer Haddadou  | [GitHub](https://github.com/saoumedi-lab/Robot-L3-) |
   | n°4 | Marius Barbier, Pauline Poette, Laurena Walter, Alix Muller | [GitHub](https://gricad-gitlab.univ-grenoble-alpes.fr/lapiedc/projet-robot-l3) |
   | n°5 | Ishimwe Diela, Gateka Aella Sania Stephy, Kanakimana Lys Leilla, Sow Mohamed, Mohamed Fall  | [GitHub](https://github.com/diela27) |
