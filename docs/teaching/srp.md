@@ -41,7 +41,7 @@ La première période du projet est consacrée à l'élaboration des documents p
 - **Sujet n°3** : [Refonte du site μGlyph](srp/Sujet_3_2026.pdf)
     - M1: Jarod Tivollier, Lili Goy ([GIT](https://gricad-gitlab.univ-grenoble-alpes.fr/chaffana/microglyph-website))
 - **Sujet n°4** : [Éditeur web de graphes UNL](srp/Sujet_4_2026.pdf)
-    - M1: Yanis Harkati and Katlyn Serre
+    - M1: Yanis Harkati and Katlyn Serre ([GIT](https://gricad-gitlab.univ-grenoble-alpes.fr/ariane-y_plus/ttedit))
 - **Sujet n°5** : [U-QUAIL — plateforme d'évaluation par des experts des réponses produites par des IA sur graphes de connaissances biomédicales](srp/Sujet_5_2026.pdf)
     - M1: Ange Kevine NIMBONA, Khadim KANE, Cedrix KENGNI
 - **Sujet n°6** : [Réalisation d'une interface de commande du synthétiseur audio modulaire RUMS](srp/Sujet_6_2026.pdf)
@@ -53,7 +53,7 @@ La première période du projet est consacrée à l'élaboration des documents p
     - M1: CETINKAYA Melih
 - **Sujet n°10** : [Interface de visualisation des résultats de classification de commentaires métacognitifs des élèves](srp/Sujet_10_2026.pdf) (Fusionné avec le sujet 9 - plus idsponible)]
 - **Sujet n°11** : [Enrichir un système générateur des parcours d’apprentissage adaptatifs](srp/Sujet_11_2026.pdf)
-    - M1: Valentin MASSARD et Romain REYMOND
+    - M1: Valentin MASSARD et Romain REYMOND ([GIT](https://github.com/Greed015/SyApA_Data_Connector)) 
 - **Sujet n°12** : [Évaluation de la performance d’un regard robotique
 dans une tâche d’interaction humain-cobot](srp/Sujet_12_2026.pdf)
 - **Sujet n°13** : Extension d'un analyseur syntaxique neuronal : développement et intégration d'un module d'analyse en dépendances
